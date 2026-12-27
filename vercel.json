@@ -1,0 +1,6 @@
+{
+  "framework": null,
+  "installCommand": "",
+  "buildCommand": "mkdir -p dist && cp index.html style.css scene.js music.js composer.js *.mp3 arches.* coast.* lake.* forest.* robots.txt sitemap.xml CREDITS.md icons-license.txt dist/",
+  "outputDirectory": "dist"
+}
